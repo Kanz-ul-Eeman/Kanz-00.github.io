@@ -5,50 +5,44 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta name="description"
-          content="Kanzul Eeman's cybersecurity portfolio, featuring security projects, technical skills and professional experience.">
+    <meta name="description" content="Kanzul Eeman's cybersecurity portfolio featuring security analysis, digital forensics, projects and technical development.">
 
-    <meta name="author" content="Kanzul Eeman">
+    <meta name="theme-color" content="#0b1511">
 
     <title>Kanzul Eeman | Cybersecurity Portfolio</title>
-
-    <link rel="stylesheet" href="style.css">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
-          rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
-    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <!-- Navigation -->
+    <!-- NAVIGATION -->
 
     <header class="header">
         <nav class="navbar container">
 
-            <a href="#home" class="logo">
-                KE<span>.</span>
+            <a href="#home" class="brand">
+                <span class="brand-mark">K</span>
+                <span>KANZUL<span class="brand-dot">.</span></span>
             </a>
 
-            <button class="menu-toggle"
-                    id="menu-toggle"
-                    aria-label="Toggle navigation"
+            <ul class="nav-links">
+                <li><a href="#about">ABOUT</a></li>
+                <li><a href="#expertise">EXPERTISE</a></li>
+                <li><a href="#projects">PROJECTS</a></li>
+                <li><a href="#experience">JOURNEY</a></li>
+                <li><a href="#contact" class="nav-cta">LET'S CONNECT ↗</a></li>
+            </ul>
+
+            <button class="menu-toggle" aria-label="Open navigation menu"
                     aria-expanded="false">
                 ☰
             </button>
-
-            <ul class="nav-links" id="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Expertise</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#experience">Experience</a></li>
-                <li><a href="#contact" class="nav-contact">Contact ↗</a></li>
-            </ul>
 
         </nav>
     </header>
@@ -56,68 +50,108 @@
 
     <main>
 
-        <!-- Hero Section -->
+        <!-- HERO -->
 
         <section class="hero container" id="home">
 
-            <div class="hero-content">
+            <div class="hero-main">
 
-                <div class="availability">
-                    <span class="status-dot"></span>
-                    CYBERSECURITY STUDENT
+                <div class="intro-label">
+                    <span class="live-dot"></span>
+                    CYBERSECURITY STUDENT · AIR UNIVERSITY
                 </div>
 
-                <p class="eyebrow">HELLO, I'M KANZUL EEMAN</p>
+                <p class="hero-pretitle">HELLO, I'M</p>
 
                 <h1>
-                    Building a safer
-                    <span>digital world.</span>
+                    Kanzul<br>
+                    <span>Eeman.</span>
                 </h1>
 
                 <p class="hero-description">
-                    Cybersecurity student passionate about security
-                    operations, vulnerability assessment, penetration
-                    testing and digital forensics.
+                    Exploring the intersection of security,
+                    technology and problem-solving.
+
+                    Building practical skills in security operations,
+                    vulnerability assessment, penetration testing
+                    and digital forensics.
                 </p>
 
-                <div class="hero-buttons">
-                    <a href="#projects" class="btn btn-primary">
-                        Explore Projects ↗
+                <div class="hero-actions">
+                    <a href="#projects" class="button button-primary">
+                        EXPLORE MY WORK ↗
                     </a>
 
-                    <a href="#contact" class="btn btn-secondary">
-                        Get in Touch
+                    <a href="#about" class="button button-outline">
+                        ABOUT ME
                     </a>
                 </div>
 
-                <div class="hero-socials">
-                    <a href="https://github.com/YOUR_USERNAME"
-                       target="_blank"
-                       rel="noopener noreferrer">GitHub ↗</a>
-
-                    <a href="https://www.linkedin.com/in/YOUR_LINKEDIN/"
-                       target="_blank"
-                       rel="noopener noreferrer">LinkedIn ↗</a>
+                <div class="hero-meta">
+                    <span>BASED IN PAKISTAN</span>
+                    <span>BS CYBER SECURITY</span>
                 </div>
 
             </div>
 
-            <div class="hero-decoration">
 
-                <div class="orbit orbit-one"></div>
-                <div class="orbit orbit-two"></div>
+            <!-- ORIGINAL SECURITY VISUAL -->
 
-                <div class="hero-symbol">
-                    <span>KE</span>
-                    <small>CYBERSECURITY</small>
+            <div class="hero-visual">
+
+                <div class="visual-top">
+                    <span>SECURITY / OVERVIEW</span>
+                    <span>KE — 001</span>
                 </div>
 
-                <div class="floating-tag tag-one">
-                    <span>01</span> Security
+                <div class="network-visual">
+
+                    <div class="network-ring ring-one"></div>
+                    <div class="network-ring ring-two"></div>
+
+                    <svg viewBox="0 0 340 300"
+                         class="network-lines"
+                         aria-hidden="true">
+
+                        <path d="M170 150 L70 65"/>
+                        <path d="M170 150 L270 65"/>
+                        <path d="M170 150 L70 235"/>
+                        <path d="M170 150 L270 235"/>
+                        <path d="M70 65 L270 65"/>
+                        <path d="M70 235 L270 235"/>
+                        <path d="M70 65 L70 235"/>
+                        <path d="M270 65 L270 235"/>
+
+                        <circle cx="170" cy="150" r="8"/>
+                        <circle cx="70" cy="65" r="5"/>
+                        <circle cx="270" cy="65" r="5"/>
+                        <circle cx="70" cy="235" r="5"/>
+                        <circle cx="270" cy="235" r="5"/>
+
+                    </svg>
+
+                    <div class="core">
+                        <span>KE</span>
+                        <small>SECURITY</small>
+                    </div>
+
                 </div>
 
-                <div class="floating-tag tag-two">
-                    <span>02</span> Investigation
+                <div class="visual-bottom">
+                    <div>
+                        <span class="visual-number">01</span>
+                        <span>OBSERVE</span>
+                    </div>
+
+                    <div>
+                        <span class="visual-number">02</span>
+                        <span>ANALYSE</span>
+                    </div>
+
+                    <div>
+                        <span class="visual-number">03</span>
+                        <span>IMPROVE</span>
+                    </div>
                 </div>
 
             </div>
@@ -125,46 +159,61 @@
         </section>
 
 
-        <!-- About Section -->
+        <!-- SPECIALIZATION STRIP -->
 
-        <section class="section about-section" id="about">
+        <section class="specialization-strip">
+            <div class="container strip-content">
+                <span>SECURITY OPERATIONS</span>
+                <span>✳</span>
+                <span>NETWORK SECURITY</span>
+                <span>✳</span>
+                <span>DIGITAL FORENSICS</span>
+                <span>✳</span>
+                <span>VULNERABILITY ASSESSMENT</span>
+            </div>
+        </section>
 
-            <div class="container">
 
-                <div class="section-heading">
-                    <span class="section-number">01 / ABOUT</span>
-                    <h2>Beyond the code.</h2>
+        <!-- ABOUT -->
+
+        <section class="section container" id="about">
+
+            <div class="section-heading">
+                <span class="section-index">01 / INTRODUCTION</span>
+                <h2>Beyond the <span>technology.</span></h2>
+            </div>
+
+            <div class="about-grid">
+
+                <div class="about-statement">
+                    <p>
+                        I believe cybersecurity is more than
+                        identifying vulnerabilities. It is about
+                        understanding systems, questioning
+                        assumptions and building stronger defences.
+                    </p>
                 </div>
 
-                <div class="about-grid">
+                <div class="about-details">
 
-                    <div class="about-intro">
-                        <h3>
-                            Curious about how systems work
-                            — and how to secure them.
-                        </h3>
-                    </div>
+                    <p>
+                        I'm Kanzul Eeman, a BS Cyber Security student
+                        at Air University Kamra Campus. My interests
+                        include security operations, penetration
+                        testing, digital forensics and network security.
+                    </p>
 
-                    <div class="about-text">
+                    <p>
+                        Through academic projects, practical labs
+                        and independent learning, I'm developing
+                        the technical and analytical skills needed
+                        to approach real-world security challenges.
+                    </p>
 
-                        <p>
-                            I am a Cybersecurity student at Air University,
-                            interested in understanding security challenges
-                            and developing practical technical skills.
-                        </p>
-
-                        <p>
-                            My interests include SOC operations,
-                            vulnerability assessment, penetration testing,
-                            digital forensics and purple team security.
-                        </p>
-
-                        <p>
-                            I believe in continuous learning, hands-on
-                            experimentation and documenting technical
-                            knowledge through practical projects.
-                        </p>
-
+                    <div class="education-card">
+                        <span>EDUCATION</span>
+                        <h3>BS Cyber Security</h3>
+                        <p>Air University · Kamra Campus</p>
                     </div>
 
                 </div>
@@ -174,247 +223,122 @@
         </section>
 
 
-        <!-- Skills Section -->
+        <!-- EXPERTISE -->
 
-        <section class="section" id="skills">
+        <section class="section expertise-section" id="expertise">
 
             <div class="container">
 
                 <div class="section-heading">
-                    <span class="section-number">02 / EXPERTISE</span>
-                    <h2>Tools & technologies.</h2>
-                    <p>Technologies I use and continue to explore.</p>
+                    <span class="section-index">02 / TECHNICAL EXPERTISE</span>
+                    <h2>Areas of <span>exploration.</span></h2>
+                    <p>
+                        Technical domains and tools I'm learning
+                        and applying through practical work.
+                    </p>
                 </div>
 
-                <div class="skills-grid">
+                <div class="expertise-grid">
 
-                    <article class="skill-card">
-                        <span class="skill-icon">01</span>
-                        <h3>Security & Testing</h3>
-                        <div class="skill-tags">
-                            <span>Nmap</span>
-                            <span>Burp Suite</span>
-                            <span>OWASP</span>
-                            <span>Vulnerability Assessment</span>
-                        </div>
-                    </article>
-
-                    <article class="skill-card">
-                        <span class="skill-icon">02</span>
-                        <h3>Network Security</h3>
-                        <div class="skill-tags">
+                    <article class="expertise-card">
+                        <span class="card-number">01</span>
+                        <div class="card-symbol">⌘</div>
+                        <h3>Security Operations</h3>
+                        <p>
+                            Understanding security events, network
+                            visibility, threat analysis and defensive
+                            security workflows.
+                        </p>
+                        <div class="tag-list">
                             <span>Wireshark</span>
-                            <span>TCP/IP</span>
-                            <span>Network Analysis</span>
+                            <span>Log Analysis</span>
+                            <span>Wazuh</span>
                         </div>
                     </article>
 
-                    <article class="skill-card">
-                        <span class="skill-icon">03</span>
-                        <h3>Operating Systems</h3>
-                        <div class="skill-tags">
-                            <span>Linux</span>
-                            <span>Kali Linux</span>
-                            <span>Windows</span>
-                            <span>Bash</span>
+
+                    <article class="expertise-card">
+                        <span class="card-number">02</span>
+                        <div class="card-symbol">⌬</div>
+                        <h3>Penetration Testing</h3>
+                        <p>
+                            Exploring web application security,
+                            vulnerability identification and
+                            authorized security testing.
+                        </p>
+                        <div class="tag-list">
+                            <span>Burp Suite</span>
+                            <span>Nmap</span>
+                            <span>OWASP</span>
                         </div>
                     </article>
 
-                    <article class="skill-card">
-                        <span class="skill-icon">04</span>
-                        <h3>Development</h3>
-                        <div class="skill-tags">
-                            <span>Python</span>
-                            <span>Java</span>
-                            <span>HTML</span>
-                            <span>CSS</span>
-                            <span>JavaScript</span>
-                        </div>
-                    </article>
 
-                    <article class="skill-card">
-                        <span class="skill-icon">05</span>
+                    <article class="expertise-card">
+                        <span class="card-number">03</span>
+                        <div class="card-symbol">◈</div>
                         <h3>Digital Forensics</h3>
-                        <div class="skill-tags">
+                        <p>
+                            Learning evidence examination,
+                            investigation workflows, documentation
+                            and digital artefact analysis.
+                        </p>
+                        <div class="tag-list">
                             <span>Autopsy</span>
                             <span>Evidence Analysis</span>
-                            <span>Email Investigation</span>
+                            <span>Reporting</span>
                         </div>
                     </article>
 
-                    <article class="skill-card">
-                        <span class="skill-icon">06</span>
-                        <h3>Security Operations</h3>
-                        <div class="skill-tags">
-                            <span>SOC Fundamentals</span>
-                            <span>Threat Detection</span>
-                            <span>Incident Response</span>
-                        </div>
-                    </article>
 
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- Projects Section -->
-
-        <section class="section projects-section" id="projects">
-
-            <div class="container">
-
-                <div class="section-heading">
-                    <span class="section-number">03 / SELECTED WORK</span>
-                    <h2>Projects & research.</h2>
-                    <p>Practical work, technical exploration and development.</p>
-                </div>
-
-                <div class="project-filters">
-
-                    <button class="filter-btn active" data-filter="all">
-                        All
-                    </button>
-
-                    <button class="filter-btn" data-filter="security">
-                        Cybersecurity
-                    </button>
-
-                    <button class="filter-btn" data-filter="development">
-                        Development
-                    </button>
-
-                    <button class="filter-btn" data-filter="research">
-                        Research
-                    </button>
-
-                </div>
-
-
-                <div class="projects-grid">
-
-                    <article class="project-card" data-category="security">
-
-                        <div class="project-top">
-                            <span>01 / SECURITY</span>
-                            <span>↗</span>
-                        </div>
-
-                        <h3>Cybersecurity Toolkit</h3>
-
+                    <article class="expertise-card">
+                        <span class="card-number">04</span>
+                        <div class="card-symbol">⌘</div>
+                        <h3>Network Security</h3>
                         <p>
-                            A Python-based collection of cybersecurity
-                            utilities designed to support security
-                            assessment and investigation workflows.
+                            Understanding network protocols,
+                            traffic analysis, system visibility
+                            and network defence fundamentals.
                         </p>
+                        <div class="tag-list">
+                            <span>TCP/IP</span>
+                            <span>Nmap</span>
+                            <span>Linux</span>
+                        </div>
+                    </article>
 
-                        <div class="project-tech">
+
+                    <article class="expertise-card">
+                        <span class="card-number">05</span>
+                        <div class="card-symbol">⌨</div>
+                        <h3>Technical Development</h3>
+                        <p>
+                            Developing programming foundations
+                            and small applications that solve
+                            practical problems.
+                        </p>
+                        <div class="tag-list">
                             <span>Python</span>
-                            <span>Security</span>
-                            <span>Flask</span>
-                        </div>
-
-                        <a href="YOUR_TOOLKIT_REPOSITORY_URL"
-                           target="_blank"
-                           rel="noopener noreferrer"
-                           class="project-link">
-                            View Repository ↗
-                        </a>
-
-                    </article>
-
-
-                    <article class="project-card" data-category="security">
-
-                        <div class="project-top">
-                            <span>02 / FORENSICS</span>
-                            <span>↗</span>
-                        </div>
-
-                        <h3>Digital Forensics Investigation</h3>
-
-                        <p>
-                            A digital investigation project involving
-                            evidence examination, email analysis,
-                            browser history and forensic documentation.
-                        </p>
-
-                        <div class="project-tech">
-                            <span>Autopsy</span>
-                            <span>Digital Forensics</span>
-                            <span>Analysis</span>
-                        </div>
-
-                        <a href="YOUR_FORENSICS_REPOSITORY_URL"
-                           target="_blank"
-                           rel="noopener noreferrer"
-                           class="project-link">
-                            View Repository ↗
-                        </a>
-
-                    </article>
-
-
-                    <article class="project-card" data-category="development">
-
-                        <div class="project-top">
-                            <span>03 / DEVELOPMENT</span>
-                            <span>↗</span>
-                        </div>
-
-                        <h3>Library Management System</h3>
-
-                        <p>
-                            A software development project focused on
-                            managing library records, books and
-                            user-related operations.
-                        </p>
-
-                        <div class="project-tech">
                             <span>Java</span>
-                            <span>Database</span>
-                            <span>OOP</span>
+                            <span>HTML/CSS</span>
                         </div>
-
-                        <a href="YOUR_LIBRARY_REPOSITORY_URL"
-                           target="_blank"
-                           rel="noopener noreferrer"
-                           class="project-link">
-                            View Repository ↗
-                        </a>
-
                     </article>
 
 
-                    <article class="project-card" data-category="research">
-
-                        <div class="project-top">
-                            <span>04 / RESEARCH</span>
-                            <span>↗</span>
-                        </div>
-
-                        <h3>AwareWear — Smart Safety Helmet</h3>
-
+                    <article class="expertise-card">
+                        <span class="card-number">06</span>
+                        <div class="card-symbol">◉</div>
+                        <h3>Purple Team Mindset</h3>
                         <p>
-                            An IoT-based worker safety concept integrating
-                            smart helmet sensors, monitoring and
-                            safety alert mechanisms.
+                            Exploring the relationship between
+                            offensive security techniques and
+                            defensive detection strategies.
                         </p>
-
-                        <div class="project-tech">
-                            <span>IoT</span>
-                            <span>Embedded Systems</span>
-                            <span>Security</span>
+                        <div class="tag-list">
+                            <span>Red Team</span>
+                            <span>Blue Team</span>
+                            <span>Detection</span>
                         </div>
-
-                        <a href="YOUR_AWAREWEAR_REPOSITORY_URL"
-                           target="_blank"
-                           rel="noopener noreferrer"
-                           class="project-link">
-                            View Project ↗
-                        </a>
-
                     </article>
 
                 </div>
@@ -424,52 +348,195 @@
         </section>
 
 
-        <!-- Experience Section -->
+        <!-- PROJECTS -->
 
-        <section class="section" id="experience">
+        <section class="section container" id="projects">
+
+            <div class="section-heading">
+                <span class="section-index">03 / SELECTED WORK</span>
+                <h2>Projects & <span>experiments.</span></h2>
+                <p>
+                    Practical work, academic development and
+                    technical exploration.
+                </p>
+            </div>
+
+            <div class="project-grid">
+
+                <article class="project-card featured-project">
+
+                    <div class="project-header">
+                        <span>01 / SECURITY TOOLKIT</span>
+                        <span class="project-status">PROJECT</span>
+                    </div>
+
+                    <h3>Cybersecurity Toolkit</h3>
+
+                    <p>
+                        A Python-based toolkit bringing together
+                        cybersecurity utilities for practical
+                        security learning and assessment.
+                    </p>
+
+                    <div class="tag-list">
+                        <span>Python</span>
+                        <span>Security</span>
+                        <span>Automation</span>
+                    </div>
+
+                    <a href="YOUR_TOOLKIT_REPOSITORY_URL"
+                       class="project-action">
+                        VIEW PROJECT ↗
+                    </a>
+
+                </article>
+
+
+                <article class="project-card">
+
+                    <div class="project-header">
+                        <span>02 / DIGITAL FORENSICS</span>
+                        <span class="project-status">ACADEMIC</span>
+                    </div>
+
+                    <h3>Digital Forensics Investigation</h3>
+
+                    <p>
+                        An academic investigation focused on
+                        digital evidence examination, artefact
+                        analysis and structured reporting.
+                    </p>
+
+                    <div class="tag-list">
+                        <span>Autopsy</span>
+                        <span>Forensics</span>
+                        <span>Documentation</span>
+                    </div>
+
+                    <a href="YOUR_FORENSICS_REPOSITORY_URL"
+                       class="project-action">
+                        VIEW PROJECT ↗
+                    </a>
+
+                </article>
+
+
+                <article class="project-card">
+
+                    <div class="project-header">
+                        <span>03 / SOFTWARE DEVELOPMENT</span>
+                        <span class="project-status">ACADEMIC</span>
+                    </div>
+
+                    <h3>Library Management System</h3>
+
+                    <p>
+                        A software development project focused
+                        on organizing library records, managing
+                        information and implementing core
+                        application functionality.
+                    </p>
+
+                    <div class="tag-list">
+                        <span>Java</span>
+                        <span>OOP</span>
+                        <span>Database</span>
+                    </div>
+
+                    <a href="YOUR_LIBRARY_REPOSITORY_URL"
+                       class="project-action">
+                        VIEW PROJECT ↗
+                    </a>
+
+                </article>
+
+
+                <article class="project-card">
+
+                    <div class="project-header">
+                        <span>04 / IOT & SAFETY</span>
+                        <span class="project-status">IN PROGRESS</span>
+                    </div>
+
+                    <h3>AwareWear</h3>
+
+                    <p>
+                        An IoT-powered smart helmet concept
+                        designed to support worker safety through
+                        sensors, monitoring and connected alerts.
+                    </p>
+
+                    <div class="tag-list">
+                        <span>IoT</span>
+                        <span>ESP</span>
+                        <span>Monitoring</span>
+                    </div>
+
+                    <a href="YOUR_AWAREWEAR_REPOSITORY_URL"
+                       class="project-action">
+                        VIEW PROJECT ↗
+                    </a>
+
+                </article>
+
+            </div>
+
+            <p class="project-note">
+                PROJECT DETAILS AND REPOSITORY LINKS WILL BE
+                UPDATED AS WORK IS PUBLISHED.
+            </p>
+
+        </section>
+
+
+        <!-- JOURNEY -->
+
+        <section class="section journey-section" id="experience">
 
             <div class="container">
 
                 <div class="section-heading">
-                    <span class="section-number">04 / JOURNEY</span>
-                    <h2>Learning by doing.</h2>
-                    <p>My professional and technical journey.</p>
+                    <span class="section-index">04 / DEVELOPMENT</span>
+                    <h2>My technical <span>journey.</span></h2>
                 </div>
 
-                <div class="timeline">
+                <div class="journey-list">
 
-                    <article class="timeline-item">
-                        <span class="timeline-date">ACADEMIC</span>
+                    <article class="journey-item">
+                        <span class="journey-number">01</span>
                         <div>
-                            <h3>Cybersecurity Education</h3>
+                            <span class="journey-label">EDUCATION</span>
+                            <h3>BS Cyber Security</h3>
                             <p>
-                                Air University — Building a foundation
-                                in cybersecurity, networks and
-                                computing.
+                                Air University, Kamra Campus.
+                                Developing academic and technical
+                                foundations in cybersecurity.
                             </p>
                         </div>
                     </article>
 
-                    <article class="timeline-item">
-                        <span class="timeline-date">PRACTICAL</span>
+                    <article class="journey-item">
+                        <span class="journey-number">02</span>
                         <div>
-                            <h3>Cybersecurity Projects</h3>
+                            <span class="journey-label">PRACTICAL LEARNING</span>
+                            <h3>Hands-on Security Labs</h3>
                             <p>
-                                Exploring security tools, conducting
-                                practical investigations and developing
-                                technical solutions.
+                                Exploring networking, web security,
+                                Linux environments and security
+                                analysis through practical exercises.
                             </p>
                         </div>
                     </article>
 
-                    <article class="timeline-item">
-                        <span class="timeline-date">COMMUNITY</span>
+                    <article class="journey-item">
+                        <span class="journey-number">03</span>
                         <div>
-                            <h3>Cybersecurity Community & CTFs</h3>
+                            <span class="journey-label">COMMUNITY</span>
+                            <h3>Cybersecurity Activities</h3>
                             <p>
                                 Participating in cybersecurity
-                                competitions, collaborative learning
-                                and technical activities.
+                                community activities, CTF learning
+                                and collaborative technical work.
                             </p>
                         </div>
                     </article>
@@ -481,38 +548,54 @@
         </section>
 
 
-        <!-- Contact Section -->
+        <!-- CONTACT -->
 
         <section class="section contact-section" id="contact">
 
-            <div class="container">
+            <div class="container contact-layout">
 
-                <span class="section-number">05 / CONTACT</span>
+                <div>
+                    <span class="section-index">05 / GET IN TOUCH</span>
 
-                <h2>
-                    Let's connect and
-                    <span>build something meaningful.</span>
-                </h2>
+                    <h2>
+                        Let's build<br>
+                        something <span>secure.</span>
+                    </h2>
 
-                <p>
-                    Interested in cybersecurity opportunities,
-                    collaboration and technical discussions?
-                </p>
+                    <p>
+                        Open to meaningful technical collaborations,
+                        cybersecurity learning opportunities
+                        and professional connections.
+                    </p>
 
-                <a href="mailto:YOUR_EMAIL@example.com"
-                   class="btn btn-primary">
-                    Get in Touch ↗
-                </a>
+                    <a href="mailto:YOUR_EMAIL@example.com"
+                       class="button button-primary">
+                        GET IN TOUCH ↗
+                    </a>
+                </div>
 
-                <div class="contact-links">
+                <div class="contact-details">
 
-                    <a href="https://github.com/YOUR_USERNAME"
-                       target="_blank"
-                       rel="noopener noreferrer">GitHub ↗</a>
+                    <div>
+                        <span>GITHUB</span>
+                        <a href="https://github.com/YOUR_USERNAME">
+                            github.com/YOUR_USERNAME ↗
+                        </a>
+                    </div>
 
-                    <a href="https://www.linkedin.com/in/YOUR_LINKEDIN/"
-                       target="_blank"
-                       rel="noopener noreferrer">LinkedIn ↗</a>
+                    <div>
+                        <span>LINKEDIN</span>
+                        <a href="https://linkedin.com/in/YOUR_LINKEDIN">
+                            Connect professionally ↗
+                        </a>
+                    </div>
+
+                    <div>
+                        <span>EMAIL</span>
+                        <a href="mailto:YOUR_EMAIL@example.com">
+                            YOUR_EMAIL@example.com
+                        </a>
+                    </div>
 
                 </div>
 
@@ -523,24 +606,25 @@
     </main>
 
 
-    <!-- Footer -->
+    <!-- FOOTER -->
 
     <footer class="footer">
-
         <div class="container footer-content">
 
-            <a href="#home" class="logo">KE<span>.</span></a>
+            <a href="#home" class="brand">
+                <span class="brand-mark">K</span>
+                <span>KANZUL<span class="brand-dot">.</span></span>
+            </a>
 
-            <p>
-                © <span id="year"></span> Kanzul Eeman.
-                Designed with purpose.
-            </p>
+            <p>DESIGNED & DEVELOPED BY KANZUL EEMAN</p>
 
-            <a href="#home">Back to top ↑</a>
+            <a href="#home">BACK TO TOP ↑</a>
 
         </div>
-
     </footer>
+
+
+    <script src="script.js"></script>
 
 </body>
 </html>
